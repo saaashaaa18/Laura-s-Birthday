@@ -1,0 +1,4 @@
+*.png
+!assets/
+!assets/*.jpg
+github-ready/
